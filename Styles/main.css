@@ -1,0 +1,13 @@
+*{
+      font-family: "Inter", sans-serif;
+}
+.news-port h1,
+.faculty-port h1,
+.admission-port h1,
+.founder-port h1,
+.untexx h1{
+    font-family: "Montserrat", sans-serif;
+}
+button {
+    cursor: pointer;
+}

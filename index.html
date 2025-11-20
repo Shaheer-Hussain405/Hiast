@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiast</title>
+    <link rel="stylesheet" href="Styles/style.css">
+    <link rel="stylesheet" href="Styles/main.css">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar  -->
+    <section >
+        <!-- upperNav -->
+        <div class="bg-blue-900 text-white flex justify-between items-center px-4 min-w-[390px]">
+            <div class="contact-info py-4 ">
+                <span class="border-r border-white py-1 px-2 text-sm md:text-default"><i class="fa-solid fa-envelope"></i> info@hiast.edu.pk</span>
+                <span class="border-l border-white py-1 px-2 text-sm md:text-default"><i class="fa-solid fa-phone"></i> 022-3821474</span>
+            </div>
+            <div class="items-center flex">
+                <div class="flex gap-3 px-2 hidden lg:flex">
+                    <div>
+                        <a href="#">
+                        <span class="py-5 px-3 hover:bg-white hover:text-black transition-all duration-200 ">Student Portal</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="#">
+                        <span class="py-5 px-3 hover:bg-white hover:text-black transition-all duration-200">Careers</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="#">
+                        <span class="py-5 px-3 hover:bg-white hover:text-black transition-all duration-200 ">Classes Schedule</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="pr-4 hidden lg:block">
+                    <div class="flex items-center gap-3">
+                        <a href="#">
+                        <i class="fa-brands fa-facebook-f hover:text-blue-600 py-1 px-2"></i>
+                        </a>
+                        <a href="#">
+                        <i class="fa-brands fa-linkedin-in hover:text-blue-600 py-1 px-2"></i>
+                        </a><a href="#">
+                        <i class="fa-brands fa-twitter hover:text-blue-600 py-1 px-2"></i>
+                        </a><a href="#">
+                        <i class="fa-brands fa-youtube hover:text-blue-600 py-1 px-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden sm:block">
+                    <div class="bg-blue-400 py-4 px-4 hover:bg-blue-600 mx-1">
+                        <a href="#">Apply Now!</a>
+                    </div>
+                </div>
+                <div class="sm:hidden block ">
+                    <div class="menu-btn">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+        <!-- lowerNav  -->
+         <div class="flex items-center justify-center lg:justify-between px-4 bg-gray-100 min-w-[390px] shadow-xl sticky top-[-1px] bg-white/95 w-full z-50">
+            <div class="py-3 ml-5">
+                <img src="Assets/logo/HiAST_Logo_AI-120x78.png" alt="" class="w-24">
+            </div>
+            <ul class="lower-navigations hidden lg:flex items-center gap-6 text-lg text-black pr-10 py-3">
+                <li><a href="#">Home</a></li>
+                <li><a href="#admission-port">Admission</a></li>
+                <li><a href="#faculties">Our Faculty</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#founders">Founders</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#footer">Contact Us</a></li>
+            </ul>
+         </div>
+    
+
+    <!-- Hero Section  -->
+     <section>
+        <div>
+            <img src="Assets/Hero/hero.png" alt="" class="w-full min-w-[390px]">
+        </div>
+     </section>
+
+     <!-- News Section  -->
+      <section id="programs">
+        <div class="container mx-auto min-w-[390px]">
+            <div class="sm:translate-y-[-2rem]">
+            <div class="bg-gray-100 shadow-xl grid grid-cols-1 md:grid-cols-4 rounded-tl-lg rounded-tr-lg ">
+                <div class="flex gap-3 justify-start items-end pt-8 pl-7 pb-8">
+                    <img src="Assets/items/icon-1.png" alt="" >
+                    <div>
+                        <h4 class="lg:text-lg text-sm font-bold">University Life</h4>
+                        <p>Overall in here</p>
+                    </div>
+                </div>
+                <div class="flex justify-start gap-3 items-end pt-8 pl-7 pb-8">
+                    <img src="Assets/items/icon-2.png" alt="">
+                    <div >
+                        <h4 class="lg:text-lg text-sm font-bold">Graduation</h4>
+                        <p>Diploma</p>
+                    </div>
+                </div>
+                <div class="flex justify-start gap-3 items-end pt-8 pl-7 pb-8">
+                    <img src="Assets/items/icon-3.png" alt="">
+                    <div>
+                        <h4 class="lg:text-lg text-sm font-bold">Athletics</h4>
+                        <p>Sports Club</p>
+                    </div>
+                </div>
+                <div class="flex justify-start gap-3 items-end pt-8 pl-7 pb-8">
+                    <img src="Assets/items/icon-4.png" alt="">
+                    <div>
+                        <h4 class="lg:text-lg text-sm font-bold">Social</h4>
+                        <p>Overall in here</p>
+                    </div>
+                </div>
+            </div>
+            <div class="news-port grid grid-cols-1 md:grid-cols-2 bg-blue-900 py-7 rounded-bl-lg rounded-br-lg">
+                <div class="bg-white m-3 rounded-lg overflow-hidden">
+                    <h1 class="text-center text-lg lg:text-xl font-bold py-3 bg-gray-200 ">Latest News</h1>
+                    <div class="h-[300px] bg-gray-100 my-3">
+                        <ul class="ml-4 overflow-y-scroll overflow-x-scroll sm:overflow-x-hidden h-[300px] ">
+                            <li class="flex py-1">  
+                                <div class="rounded-[8px] shadow-lg border-gray px-4 py-4 bg-white whitespace-nowrap mr-3 font-bold w-30">
+                                    <h5>SEP 30</h5>
+                                </div>
+                                <div class="rounded-[8px] hover:bg-yellow-100 border-gray bg-white w-full border-b-4 border-b-blue-800 px-3 py-1">
+                                <a href="#">
+                                    <h4 class="text-xl">Midterm Examination Schedule 2025</h4>
+                                    <p class="text-sm">Please click here to view details!</p>
+                                </a>
+                                </div>
+                            </li>
+                            <li class="flex py-1">
+                                 <div class="rounded-[8px] shadow-lg border-gray px-4 py-4 bg-white whitespace-nowrap mr-3 font-bold w-30">
+                                    <h5>SEP 25</h5>
+                                </div>
+                                <div class="rounded-[8px] hover:bg-yellow-100 border-gray bg-white w-full border-b-4 border-b-blue-800 px-3 py-1">
+                                <a href="#">
+                                    <h4 class="text-xl">19th Batch Convocation 2025</h4>
+                                    <p class="text-sm">Please click here to view details!</p>
+                                </a>
+                                </div>
+                            </li>
+                            <li class="flex py-1">
+                                 <div class="rounded-[8px] shadow-lg border-gray px-4 py-4 bg-white whitespace-nowrap mr-3 font-bold w-30">
+                                    <h5>SEP 15</h5>
+                                </div>
+                                <div class="rounded-[8px] hover:bg-yellow-100 border-gray bg-white w-full border-b-4 border-b-blue-800 px-3 py-1">
+                                <a href="#">
+                                    <h4 class="text-xl">Final Exam Schedule 2025</h4>
+                                    <p class="text-sm">Please click here to view details!</p>
+                                </a>
+                                </div>
+                            </li>
+                            <li class="flex py-1">
+                                 <div class="rounded-[8px] shadow-lg border-gray px-4 py-4 bg-white whitespace-nowrap mr-3 font-bold w-30">
+                                    <h5>SEP 10</h5>
+                                </div>
+                                <div class="rounded-[8px] hover:bg-yellow-100 border-gray bg-white w-full border-b-4 border-b-blue-800 px-3 py-1">
+                                <a href="#">
+                                    <h4 class="text-xl">Summer Camp 2025</h4>
+                                    <p class="text-sm">Please click here to view details!</p>
+                                </a>
+                                </div>
+                            </li>
+                            <li class="flex py-1">
+                                 <div class="rounded-[8px] shadow-lg border-gray px-4 py-4 bg-white whitespace-nowrap mr-3 font-bold w-30">
+                                    <h5>AUG 31</h5>
+                                </div>
+                                <div class="rounded-[8px] hover:bg-yellow-100 border-gray bg-white w-full border-b-4 border-b-blue-800 px-3 py-1">
+                                <a href="#">
+                                    <h4 class="text-xl">Fee Bill 2025</h4>
+                                    <p class="text-sm">Please click here to view details!</p>
+                                </a>
+                                </div>
+                            </li>
+                            <li class="flex py-1">
+                                 <div class="rounded-[8px] shadow-lg border-gray px-4 py-4 bg-white whitespace-nowrap mr-3 font-bold w-30">
+                                    <h5>AUG 25</h5>
+                                </div>
+                                <div class="rounded-[8px] hover:bg-yellow-100 border-gray bg-white w-full border-b-4 border-b-blue-800 px-3 py-1">
+                                <a href="#">
+                                    <h4 class="text-xl">Sports Week 2025</h4>
+                                    <p class="text-sm">Please click here to view details!</p>
+                                </a>
+                                </div>
+                            </li>
+				<li class="flex py-1">
+                                 <div class="rounded-[8px] shadow-lg border-gray px-4 py-4 bg-white whitespace-nowrap mr-3 font-bold w-30">
+                                    <h5>AUG 10</h5>
+                                </div>
+                                <div class="rounded-[8px] hover:bg-yellow-100 border-gray bg-white w-full border-b-4 border-b-blue-800 px-3 py-1">
+                                <a href="#">
+                                    <h4 class="text-xl">Summer Internship Program 2025</h4>
+                                    <p class="text-sm">Please click here to view details!</p>
+                                </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-white m-3 rounded-lg">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/F0Jsni_ffLU/autoplay=1"
+                    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen class="rounded-lg w-full h-[300px] lg:h-[100%]">
+                </iframe>
+                </div>
+            </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- Faculty Section  -->
+       <section id="faculties">
+        <div class="container mx-auto py-6 px-4 min-w-[390px]">
+            <div class="faculty-port">
+                <h1 class="text-2xl font-bold text-center py-5">OUR FACULTIES & INSTITUTES</h1>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 my-8 ">
+                <div class="group border-3 hover:border-green-700 transition-all duration-250 rounded-xl mx-6 shadow-2xl ">
+                    <div>
+                        <a href="#">
+                    <img src="Assets/items/cs.avif" alt="" class="rounded-lg transition-all duration-250 my-2 md:my-0">
+                    </a>
+                    </div>
+                    <div class="bg-white text-center py-4 rounded-lg">
+                        <a href="#">
+                        <h2 class="text-2xl font-bold group-hover:text-green-600">Faculty of Computer Science</h2>
+                        <p class="text-sm py-1 ">Department of Computer Science, Software Engineering, Cyber Security, Data Science, Artificial Intelligence</p>
+                        </a>
+                    </div>
+                </div>
+                     <div class="group border-3 rounded-xl mx-6 shadow-2xl  hover:green-blue-700 transition-all duration-250 flex flex-col justify-between my-2 md:my-0">
+                    <div>
+                    <a href="#">
+                    <img src="Assets/items/bba.jpg" alt="" class="w-full rounded-lg transition-all duration-250">
+                    </a>
+                    </div>
+                    <div class="bg-white text-center py-4 rounded-lg ">
+                        <a href="#">
+                        <h2 class="text-2xl font-bold group-hover:text-green-600">Faculty of BBA</h2>
+                        <p class="text-sm py-1">Department of Business Administration, Marketing, Finance, HRM, Supply Chain Management</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+       </section>
+
+       <!-- Admission Section  -->
+        <section class="relative" id="admission-port">
+            <div class="absolute top-0 left-0 inset-0 -z-10 min-w-[390px]">
+                <img src="Assets/items/admission-bg.jpg" alt="" >
+            </div>
+            <div class="absolute bg-black/50 inset-0 -z-10 min-w-[390px]"></div>
+
+            <div class="container mx-auto z-10 py-10 min-w-[390px]  ">
+                <div class="admission-port grid grid-cols-1 ">
+                    <div>
+                        <h1 class="text-center text-2xl font-bold text-white py-8">ADMISSIONS</h1>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3  gap-4">
+                            <div class="border-gray rounded-lg border hover:border-white bg-[#4C4C4C] flex flex-col justify-between text-white items-center px-8 py-10 text-center gap-2 mx-5 hover:scale-101
+                            transition-all duration-200">
+                                <i class="fa-solid fa-people-line text-4xl"></i>
+                                <h2 class="text-white text-lg font-bold pt-3">Undergraduate Admission</h2>
+                                <p class="text-white text-sm">Information related to Undergraduate Admissions</p>
+                                <button class="py-2 px-3 bg-emerald-600 active:scale-95 rounded-full">Learn more</button>
+                            </div>
+                            <div class="border-gray rounded-lg border hover:border-white  bg-[#4C4C4C] flex flex-col justify-between text-white items-center px-8 py-10 text-center gap-2 mx-5 hover:scale-101 transition-all duration-200">
+                                <i class="fa-solid fa-people-line text-4xl"></i>
+                                <h2 class="text-white text-lg font-bold pt-3">Junior School</h2>
+                                <p class="text-white text-sm">Early education that blends fun, values, and learning together.</p>
+                                <button class="py-2 px-3 bg-emerald-600 active:scale-95 rounded-full">Learn more</button>
+                            </div>
+                            <div class="border-gray rounded-lg border hover:border-white bg-[#4C4C4C] flex flex-col justify-between text-white items-center px-8 py-10 text-center gap-2 mx-5 hover:scale-101 transition-all duration-200">
+                                <i class="fa-solid fa-people-line text-4xl"></i>
+                                <h2 class="text-white text-lg font-bold pt-3">School & College</h2>
+                                <p class="text-white text-sm">Quality education that builds discipline, knowledge, and creativity for growing learners</p>
+                                <button class="py-2 px-3 bg-emerald-600 active:scale-95 rounded-full">Learn more</button>
+                            </div>
+                            <div class="border-gray rounded-lg border hover:border-white bg-[#4C4C4C] flex flex-col justify-between text-white items-center px-8 py-10 text-center gap-2 mx-5 hover:scale-101 transition-all duration-200">
+                                <i class="fa-solid fa-people-line text-4xl"></i>
+                                <h2 class="text-white text-lg font-bold pt-3">RCM</h2>
+                                <p class="text-white text-sm">Information related to Undergraduate Admissions</p>
+                                <button class="py-2 px-3 bg-emerald-600 active:scale-95 rounded-full">Learn more</button>
+                            </div>
+                            <div class="border-gray rounded-lg border hover:border-white bg-[#4C4C4C] flex flex-col justify-between text-white items-center px-8 py-10 text-center gap-2 mx-5 hover:scale-101 transition-all duration-200">
+                                <i class="fa-solid fa-bars-staggered text-4xl"></i>
+                                <h2 class="text-white text-lg font-bold pt-3">Fee Structure</h2>
+                                <p class="text-white text-sm">Information related to Fee Structure</p>
+                                <button class="py-2 px-3 bg-emerald-600 active:scale-95 rounded-full">Learn more</button>
+                            </div>
+                            <div class="border-gray rounded-lg border hover:border-white bg-[#4C4C4C] flex flex-col justify-between text-white items-center px-8 py-10 text-center gap-2 mx-5 hover:scale-101 transition-all duration-200">
+                                <i class="fa-solid fa-book-open text-4xl"></i>
+                                <h2 class="text-white text-lg font-bold pt-3">Apply Now!</h2>
+                                <p class="text-white text-sm">Apply now by visiting the admissions website</p>
+                                <button class="py-2 px-3 bg-emerald-600 active:scale-95 rounded-full">Learn more</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Founder section  -->
+         <section id="founders">
+            <div class="founder-port container mx-auto lg:px-6 pt-10 pb-20 min-w-[390px]">
+                <div class="relative">
+                <h1 class="py-8 mb-5 text-4xl font-bold text-center z-50"><span>Founders</span> Of Hiast</h1>
+                <img src="Assets/items/attacher.png" alt="" class="hidden lg:block absolute scale-85 top-20 left-0 z-5">
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 mt-30"> 
+                    <div class="untexx flex flex-col justify-center items-center  py-5 md:py-0 translate-y-10">
+                        <img src="Assets/Founders/M,Qureshi.jpg" alt="" class="w-60 lg:w-75 rounded-lg">
+                        <h1 class="py-3 font-bold text-lg ">Dr. S. M. Quresh</h1>
+                    </div>
+                    <div class="untexx flex flex-col justify-center items-center pt-15 pb-2 md:py-0">
+                        <img src="Assets/Founders/M.Khalid.jpeg" alt="" class="w-60 lg:w-75 rounded-lg">
+                        <h1 class="py-3 font-bold text-lg">Muhammad Khalid Khan</h1>
+                    </div>
+                    <div class="untexx flex flex-col justify-center items-center  py-5 md:py-0 md:translate-y-10 ">
+                        <img src="Assets/Founders/sir-majeed.jpg" alt="" class="w-60 lg:w-75 rounded-lg">
+                        <h1 class="py-3 font-bold text-lg"> Abdul Majeed Khanzada </h1>
+                    </div>
+                </div>
+            </div>
+         </section>
+
+        <!-- Footer Section  -->
+         <section class="bg-black/100 text-white min-w-[390px]" id="footer">
+            <div class="container mx-auto min-w-[390px]">
+                
+                <div class="grid grid-cols-1 md:grid-cols-4 p-6 py-10">
+                    <div class="flex flex-col items-center justify-center py-2 md:py-0">
+                        <img src="Assets/logo/HiAST_Logo_AI-120x78.png" alt="">
+                        <p>Autobahn, Latifabad No. 2, Hyderabad, Sindh, Pakistan</p>
+                    </div>
+                    <div class="py-2 sm:py-0">
+                        <h3 class="py-3 text-xl font-bold text-center sm:text-start md:text-center">Contact Us</h3>
+                        <div class="flex flex-col gap-3 py-4 text-gray-300 text-center sm:text-start md:text-center">
+                            <a href="#">                     
+                                022-3821474
+                            </a>
+                            <a href="#">
+                                022-3821474
+                            </a>
+                            <a href="#">
+                                022-3821474
+                            </a>
+                            <a href="#">
+                                email: info@hiast.edu.pk
+                            </a>
+                        </div>
+                    </div>
+                    <div class="py-2 sm:py-0">
+                        <h3 class="py-3 text-xl font-bold text-center ">Admissions</h3>
+                        <div class="flex flex-col gap-3 py-4 text-gray-300 text-center">
+                        <a href="#">
+                            Royal Cedar Montessori
+                        </a>
+                        <a href="#">
+                            College
+                        </a>
+                        <a href="#">
+                            University
+                        </a>
+                        </div>
+                    </div>
+                    <div class="py-2 sm:py-0">
+                        <h3 class="py-3 text-xl font-bold text-center sm:text-end md:text-center">Quick Links</h3>
+                        <div class="flex flex-col gap-3 py-4 text-gray-300 text-center sm:text-end md:text-center">
+                        <a href="#">
+                            Alumni
+                        </a>
+                        <a href="#">
+                            Admission
+                        </a>
+                        <a href="#">
+                            Board Of Directors
+                        </a>
+                        <a href="#">
+                            Contact Us
+                        </a>
+                        <a href="#">
+                            About Us
+                        </a>
+                    </div>
+                    </div>
+                </div>
+                <div class="bg-gray-900 text-center py-4 max-w-[1366px]">
+                    <p>Copyright © 2024 Hiast. All rights reserved. Designed by <span class="text-blue-600">Shaheer</span></p>
+            </div>
+         </section>
+</body>
+</html>
